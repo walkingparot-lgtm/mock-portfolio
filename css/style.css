@@ -1,4 +1,4 @@
-﻿/* ---------- fonts ---------- */
+/* ---------- fonts ---------- */
 @font-face {
   font-family: Figtree;
   font-style: normal;
@@ -682,9 +682,7 @@ button {
 }
 
 .identity-bio .lead {
-  text-align: justify;
-  text-justify: inter-word;
-  hyphens: auto;
+  text-align: left;
   text-wrap: pretty;
 }
 
@@ -2922,9 +2920,7 @@ textarea.input {
     color: var(--ink);
   }
     .identity-bio .lead {
-      text-align: justify;
-      text-justify: inter-word;
-      hyphens: auto;
+      text-align: left;
       text-wrap: pretty;
     }
   .metric-value {
