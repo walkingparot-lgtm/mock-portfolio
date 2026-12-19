@@ -682,8 +682,9 @@ button {
 }
 
 .identity-bio .lead {
-  text-align: left;
-  hyphens: none;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
   text-wrap: pretty;
 }
 
@@ -2921,8 +2922,9 @@ textarea.input {
     color: var(--ink);
   }
     .identity-bio .lead {
-      text-align: left;
-      hyphens: none;
+      text-align: justify;
+      text-justify: inter-word;
+      hyphens: auto;
       text-wrap: pretty;
     }
   .metric-value {
